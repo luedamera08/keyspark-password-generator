@@ -13,6 +13,11 @@ A privacy-first mobile password and passphrase generator built with React Native
 - Choose a hyphen or space between passphrase words
 - Built-in password safety tips
 
+## Screenshots
+
+| Password generator | Passphrase generator | Safety tips |
+| --- | --- | --- |
+|| <img src="./assets/images/screenshots/home.png.jpeg" width="230" alt="KeySpark password generator screen" /> | <img src="./assets/images/screenshots/passphrase.png.jpeg" width="230" alt="KeySpark passphrase generator screen" /> | <img src="./assets/images/screenshots/safety-tips.png.jpeg" width="230" alt="KeySpark safety tips screen" /> |
 ## Privacy
 
 KeySpark does not create accounts, use a backend, or save generated passwords and passphrases. Generation happens locally on the device.
